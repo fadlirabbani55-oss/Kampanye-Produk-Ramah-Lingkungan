@@ -8,7 +8,6 @@ interface NavbarProps {
 
 const NAV_LINKS = [
   { label: 'Tentang Kampanye', href: '#tentang' },
-  { label: 'Edukasi', href: '#edukasi' },
   { label: 'Produk', href: '#produk' },
   { label: 'Komunitas', href: '#komunitas' },
 ];
